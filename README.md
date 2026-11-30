@@ -72,8 +72,8 @@
 <!-- Cards switch with the viewer's GitHub theme. Dark = GitHub dark bg (#0d1117), Light = white; UCLA blue/gold accents. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=FFD100&icon_color=8BB8E8&text_color=c9d1d9" />
-    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=2774AE&icon_color=2774AE&text_color=1f2328" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FFD100&icon_color=8BB8E8&text_color=c9d1d9" />
+    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&bg_color=ffffff&title_color=2774AE&icon_color=2774AE&text_color=1f2328" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=patlerds&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=FFD100&text_color=c9d1d9" />
