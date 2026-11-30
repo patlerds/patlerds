@@ -82,5 +82,5 @@
 
 <p align="center">
   <!-- TODO -->
-  📫 <a href="mailto:YOUR_EMAIL">Email</a> · <a href="LINKEDIN_URL">LinkedIn</a> · <a href="SITE_URL">Website</a>
+  📫 <a href="mailto:patlerds@gmail.com">Email</a> · <a href="https://linkedin.com/in/patlerds">LinkedIn</a> · <a href="https://www.dot.cards/patlerds">Website</a>
 </p>
