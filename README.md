@@ -14,8 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=patlerds&label=Profile%20views&color=2774AE&style=flat" />
   <a href="https://github.com/patlerds?tab=followers"><img src="https://img.shields.io/github/followers/patlerds?label=Followers&style=flat&color=FFD100" /></a>
   <a href="https://github.com/patlerds?tab=repositories"><img src="https://img.shields.io/badge/UCLA-'27-2774AE?style=flat" /></a>
-  <!-- TODO: link -->
-  <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat&logo=linkedin" /></a>
+  <a href="https://linkedin.com/in/patlerds"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat&logo=linkedin" /></a>
 </p>
 
 ---
@@ -70,17 +69,26 @@
 
 ## 📈 Live stats
 
+<!-- Cards switch with the viewer's GitHub theme. Dark = GitHub dark bg (#0d1117), Light = white; UCLA blue/gold accents. -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patlerds&layout=compact&hide_border=true&langs_count=6" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=FFD100&icon_color=8BB8E8&text_color=c9d1d9" />
+    <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=patlerds&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=2774AE&icon_color=2774AE&text_color=1f2328" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=patlerds&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=FFD100&text_color=c9d1d9" />
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patlerds&layout=compact&hide_border=true&langs_count=6&bg_color=ffffff&title_color=2774AE&text_color=1f2328" />
+  </picture>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=patlerds&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=patlerds&hide_border=true&background=0d1117&ring=FFD100&fire=FFD100&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=FFD100&sideLabels=8BB8E8&dates=8b949e&stroke=30363d" />
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=patlerds&hide_border=true&background=ffffff&ring=2774AE&fire=FFD100&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=2774AE&sideLabels=2774AE&dates=57606a&stroke=d0d7de" />
+  </picture>
 </p>
 
 ---
 
 <p align="center">
-  <!-- TODO -->
   📫 <a href="mailto:patlerds@gmail.com">Email</a> · <a href="https://linkedin.com/in/patlerds">LinkedIn</a> · <a href="https://www.dot.cards/patlerds">Website</a>
 </p>
